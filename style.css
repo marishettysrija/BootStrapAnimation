@@ -1,0 +1,30 @@
+.hero{
+    animation: fadeIn 2s ease-in-out;
+}
+
+.ai-card{
+    transition: all 0.4s ease;
+}
+
+.ai-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+}
+
+.btn{
+    transition: all 0.3s ease;
+}
+
+.btn:hover{
+    transform: scale(1.1);
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+    }
+
+    to{
+        opacity:1;
+    }
+}
